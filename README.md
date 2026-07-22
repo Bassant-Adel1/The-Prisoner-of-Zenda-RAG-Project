@@ -1,7 +1,7 @@
-# Prisoner of Zenda — RAG Study Assistant
+# 👑 Zenda Scholar
 
-A retrieval-augmented generation assistant for Anthony Hope's *The Prisoner of Zenda* (Thanaweya Amma
-English literature set text). Ask a plot or character question in your own words and get a grounded
+A retrieval-augmented generation study assistant for Anthony Hope's *The Prisoner of Zenda* (Thanaweya
+Amma English literature set text). Ask a plot or character question in your own words and get a grounded
 answer with the exact chapter(s) cited.
 
 ## Pipeline sequence
